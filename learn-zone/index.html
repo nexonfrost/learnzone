@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Farel Aji Saputra | Learn Zone TRK Polindra</title>
+    <meta
+      name="description"
+      content="Portofolio digital dan catatan belajar semester 1 Teknologi Rekayasa Komputer, Polindra."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Literata:ital,wght@0,400;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="#atas">Learn Zone</a>
+      <button
+        class="burger"
+        aria-label="Buka menu"
+        aria-expanded="false"
+        aria-controls="nav"
+      >
+        Menu
+      </button>
+      <nav id="nav">
+        <a href="#profil">Profil</a>
+        <a href="#cv">CV</a>
+        <a href="#materi">Resume materi</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+    </header>
+
+    <main id="atas">
+      <section class="hero">
+        <div class="hero-text">
+          <p class="kicker">
+            Catatan belajar semester 1, D4 Teknologi Rekayasa Komputer
+          </p>
+          <h1>Farel Aji Saputra</h1>
+          <p class="lead">
+            Mahasiswa baru Politeknik Negeri Indramayu. Situs ini merangkum apa
+            yang saya pelajari: dari kabel dan resistor sampai C++ dan etika
+            profesi.
+          </p>
+          <a class="btn" href="#materi">Baca resume materi</a>
+        </div>
+      </section>
+
+      <section id="profil" class="block">
+        <h2>Profil</h2>
+        <div class="profil-grid">
+          <img
+            class="foto"
+            src="img/foto.jpg"
+            alt="Foto Farel Aji Saputra"
+            width="220"
+            height="260"
+            onerror="this.style.display = 'none'"
+          />
+          <div>
+            <p>
+              Saya Farel, lahir di Bekasi dan lulusan SMKN 2 Kota Bekasi.
+              Sekarang saya kuliah di Prodi D4 Teknologi Rekayasa Komputer,
+              Polindra, angkatan 2026. Saya tertarik pada dunia teknologi
+              sekaligus hal-hal kreatif, terbiasa berpikir terstruktur, teliti
+              terhadap detail, dan senang belajar hal baru secara otodidak, dari
+              dasar pemrograman sampai desain grafis untuk kebutuhan konten
+              organisasi. Saya tergabung di kelompok 1 "Nobara" saat orientasi
+              kampus.
+            </p>
+            <dl class="facts">
+              <dt>NIM</dt>
+              <dd>2609012</dd>
+              <dt>Kelas</dt>
+              <dd>Teknologi Rekayasa Komputer 2026</dd>
+              <dt>Kampus</dt>
+              <dd>Politeknik Negeri Indramayu</dd>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section id="cv" class="block alt">
+        <h2>Curriculum Vitae</h2>
+        <div class="cv-grid">
+          <div>
+            <h3>Pendidikan</h3>
+            <ul class="timeline">
+              <li>
+                <b>2026 sekarang</b>D4 Teknologi Rekayasa Komputer, Politeknik
+                Negeri Indramayu
+              </li>
+              <li><b>Lulus 2026</b>SMKN 2 Kota Bekasi</li>
+            </ul>
+            <h3>Pengalaman organisasi</h3>
+            <ul class="timeline">
+              <li>
+                <b>Magang Divisi Kominfo, Himaterakom Polindra</b>Membuat poster
+                dan live report untuk publikasi Kominfo, serta ikut menyusun
+                bahan presentasi tim.
+              </li>
+              <li>
+                <b>Perpustakaan SMKN 2</b>Membantu menata buku di rak,
+                mengarsipkan dokumen, dan melayani peminjaman buku.
+              </li>
+            </ul>
+            <h3>Pelatihan dan sertifikat</h3>
+            <ul class="timeline">
+              <li>
+                <b>Kaderisasi</b>LKDO, LKMM-M, dan LKMM-D, termasuk pembelajaran
+                kerja di bidang Staff Kewirausahaan.
+              </li>
+              <li>
+                <b>Sertifikat</b>TOEIC Listening and Reading. Huawei ICT
+                Academy, Overview of AI (kode ICT20250918004459).
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h3>Hard skill</h3>
+            <ul class="chips">
+              <li>C++, HTML, PHP, Java (dasar)</li>
+              <li>Konfigurasi jaringan (Cisco Packet Tracer)</li>
+              <li>Linux Ubuntu (dasar)</li>
+              <li>Elektronika dasar (Proteus)</li>
+              <li>Desain grafis</li>
+              <li>Perancangan presentasi</li>
+            </ul>
+            <h3>Soft skill</h3>
+            <ul class="chips">
+              <li>Kerja sama tim</li>
+              <li>Tahan tekanan</li>
+              <li>Percaya diri presentasi</li>
+              <li>Tanggap dan adaptif</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="materi" class="block">
+        <h2>Resume materi semester 1</h2>
+        <p class="muted">
+          Pilih mata kuliah. Setiap tab punya link unduh materinya.
+        </p>
+        <div class="tabs" role="tablist" aria-label="Mata kuliah">
+          <button
+            role="tab"
+            aria-selected="true"
+            aria-controls="p-web"
+            id="t-web"
+          >
+            Web dasar
+          </button>
+          <button
+            role="tab"
+            aria-selected="false"
+            aria-controls="p-alpro"
+            id="t-alpro"
+            tabindex="-1"
+          >
+            Algoritma
+          </button>
+          <button
+            role="tab"
+            aria-selected="false"
+            aria-controls="p-listrik"
+            id="t-listrik"
+            tabindex="-1"
+          >
+            Dasar listrik
+          </button>
+          <button
+            role="tab"
+            aria-selected="false"
+            aria-controls="p-etika"
+            id="t-etika"
+            tabindex="-1"
+          >
+            Etika profesi
+          </button>
+          <button
+            role="tab"
+            aria-selected="false"
+            aria-controls="p-ing"
+            id="t-ing"
+            tabindex="-1"
+          >
+            B. Inggris
+          </button>
+          <button
+            role="tab"
+            aria-selected="false"
+            aria-controls="p-linux"
+            id="t-linux"
+            tabindex="-1"
+          >
+            Linux dan SO
+          </button>
+        </div>
+
+        <article
+          class="panel"
+          id="p-web"
+          role="tabpanel"
+          aria-labelledby="t-web"
+        >
+          <h3>Pemrograman web dasar</h3>
+          <p>
+            <b>Tentang Learn Zone:</b> sesi tempat mahasiswa semester 1 belajar
+            langsung dari kakak kelas semester 3. Prodi TRK baru berjalan dua
+            tahun, jadi kakak tingkat tertua kami ada di semester 3. Materi web
+            ini saya dapat dari sesi tersebut.
+          </p>
+          <p>
+            HTML menyusun isi halaman, CSS mengatur tampilannya, JavaScript
+            menambah interaksi. Website ini memakai ketiganya tanpa framework.
+          </p>
+          <ul>
+            <li>
+              <b>Struktur HTML:</b> <code>&lt;!DOCTYPE html&gt;</code>,
+              <code>&lt;head&gt;</code> untuk judul dan meta,
+              <code>&lt;body&gt;</code> untuk isi. Tag semantik seperti
+              <code>header</code>, <code>nav</code>, <code>main</code>,
+              <code>section</code>, <code>footer</code> menjelaskan peran tiap
+              bagian.
+            </li>
+            <li>
+              <b>Styling CSS:</b> selector, warna, tipografi, dan box model
+              (content, padding, border, margin).
+            </li>
+            <li>
+              <b>Layouting:</b> Flexbox untuk satu arah, Grid untuk dua arah.
+              <code>@media</code> membuat tampilan responsif di layar HP.
+            </li>
+            <li>
+              <b>JavaScript:</b> membaca elemen dengan
+              <code>querySelector</code>, merespons event seperti
+              <code>input</code> dan <code>click</code>.
+            </li>
+          </ul>
+          <h4>Contoh struktur HTML</h4>
+          <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="id"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+  &lt;title&gt;Halaman Saya&lt;/title&gt;
+  &lt;link rel="stylesheet" href="style.css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;header&gt;&lt;h1&gt;Judul&lt;/h1&gt;&lt;/header&gt;
+  &lt;main&gt;&lt;section&gt;&lt;p&gt;Isi halaman.&lt;/p&gt;&lt;/section&gt;&lt;/main&gt;
+  &lt;script src="main.js"&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+          <h4>Flexbox: tata letak satu arah</h4>
+          <pre><code>.menu { display: flex; gap: 1rem; justify-content: center; }</code></pre>
+          <h4>Grid: tata letak dua arah</h4>
+          <pre><code>.kartu { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+@media (max-width: 760px) {
+  .kartu { grid-template-columns: 1fr; } /* satu kolom di HP */
+}</code></pre>
+          <h4>JavaScript: merespons input</h4>
+          <pre><code>const slider = document.querySelector('#volt');
+slider.addEventListener('input', () =&gt; {
+  console.log('Nilai sekarang:', slider.value);
+});</code></pre>
+        </article>
+
+        <article
+          class="panel"
+          id="p-alpro"
+          role="tabpanel"
+          aria-labelledby="t-alpro"
+          hidden
+        >
+          <h3>Algoritma dan pemrograman (C++)</h3>
+          <p>
+            Praktikum 1: mengenal C++ dan menyiapkan Visual Studio Code dengan
+            compiler MinGW.
+          </p>
+          <pre><code>#include &lt;iostream&gt;
+using namespace std;
+int main()
+{
+   cout &lt;&lt; "Saya sedang belajar ALPRO dengan bahasa C++";
+   return 0;
+}</code></pre>
+          <ul>
+            <li>
+              <b>Case sensitive:</b> huruf besar dan kecil dibedakan, jadi
+              <code>a</code> dan <code>A</code> adalah dua variabel berbeda.
+            </li>
+            <li>
+              <b>Komentar:</b> <code>//</code> untuk satu baris,
+              <code>/* ... */</code> untuk beberapa baris.
+            </li>
+            <li>
+              <b>#include:</b> perintah ke kompiler untuk memuat pustaka.
+              Contoh: <code>&lt;iostream&gt;</code> (input output),
+              <code>&lt;string&gt;</code>, <code>&lt;vector&gt;</code>,
+              <code>&lt;cmath&gt;</code>, <code>&lt;algorithm&gt;</code>.
+            </li>
+            <li>
+              <b>main():</b> fungsi utama yang pertama dijalankan. Setiap
+              pernyataan diakhiri titik koma.
+            </li>
+            <li>
+              <b>Alur kerja:</b> simpan sebagai <code>.cpp</code>, compile, lalu
+              jalankan (Code Runner).
+            </li>
+          </ul>
+          <p class="dl">
+            <a href="materi/algoritma_dan_pemprogaman.pdf"
+              >Unduh materi: algoritma_dan_pemprogaman.pdf</a
+            >
+          </p>
+        </article>
+
+        <article
+          class="panel"
+          id="p-listrik"
+          role="tabpanel"
+          aria-labelledby="t-listrik"
+          hidden
+        >
+          <h3>Dasar teknik elektro: Hukum Ohm</h3>
+          <p>
+            Georg Simon Ohm merumuskannya pada 1827: pada suhu konstan, arus
+            dalam penghantar sebanding dengan tegangan di ujung-ujungnya.
+          </p>
+          <p class="formula">V = I × R</p>
+          <ul>
+            <li>
+              <b>Tegangan (V):</b> beda potensial yang mendorong elektron,
+              satuan volt.
+            </li>
+            <li>
+              <b>Arus (I):</b> muatan yang mengalir per satuan waktu, satuan
+              ampere.
+            </li>
+            <li>
+              <b>Hambatan (R):</b> kemampuan bahan menghambat arus, satuan ohm.
+              Dipengaruhi bahan, panjang dan tebal kawat, serta suhu.
+            </li>
+          </ul>
+          <p>
+            <b>Contoh:</b> V = 12 V dan R = 4 Ω, maka I = 12 / 4 = 3 A. Buktikan
+            sendiri di simulasi berikut.
+          </p>
+          <div class="lab" aria-labelledby="lab-title">
+            <h2 id="lab-title">Coba Hukum Ohm</h2>
+            <p class="muted">
+              Geser tegangan dan hambatan, arus dihitung langsung.
+            </p>
+            <label for="volt"
+              >Tegangan <output id="voltOut">12</output> V</label
+            >
+            <input id="volt" type="range" min="1" max="24" value="12" />
+            <label for="ohm">Hambatan <output id="ohmOut">4</output> Ω</label>
+            <input id="ohm" type="range" min="1" max="100" value="4" />
+            <div class="result">
+              <span>I = V / R</span>
+              <strong id="amp">3.00 A</strong>
+              <span id="watt">Daya P = 36.0 W</span>
+            </div>
+          </div>
+          <p class="dl">
+            <a href="materi/dasar_listrik.pdf"
+              >Unduh materi: dasar_listrik.pdf</a
+            >
+          </p>
+        </article>
+
+        <article
+          class="panel"
+          id="p-etika"
+          role="tabpanel"
+          aria-labelledby="t-etika"
+          hidden
+        >
+          <h3>Etika profesi: tinjauan umum etika</h3>
+          <ul>
+            <li>
+              <b>Etika</b> adalah ilmu tentang baik dan buruk serta hak dan
+              kewajiban moral. Kata ini berasal dari bahasa Yunani
+              <i>ethos</i> (kebiasaan).
+            </li>
+            <li>
+              <b>Moral</b> menekankan cara bertindak yang benar. Etika menjawab
+              alasannya.
+            </li>
+            <li>
+              <b>Sanksi pelanggaran:</b> sanksi sosial untuk kesalahan kecil,
+              sanksi hukum (pidana dan perdata) untuk yang merugikan hak orang
+              lain.
+            </li>
+            <li>
+              <b>PAPA, empat isu etika era informasi:</b> Privacy, Accuracy,
+              Property, Accessibility.
+            </li>
+          </ul>
+          <p>
+            Nilai dan moral efektif mencegah pelanggaran bila ada kesadaran.
+            Karena kontrolnya sulit, hukum hadir, dan hukum pun butuh moral yang
+            baik.
+          </p>
+          <p class="dl">
+            <a href="materi/etika_profesi.pdf"
+              >Unduh materi: etika_profesi.pdf</a
+            >
+          </p>
+        </article>
+
+        <article
+          class="panel"
+          id="p-ing"
+          role="tabpanel"
+          aria-labelledby="t-ing"
+          hidden
+        >
+          <h3>Bahasa Inggris 1</h3>
+          <ul>
+            <li>
+              <b>Jenis kata dan akhirannya:</b> noun (-er, -or, -ist, -ian,
+              -ness, -ion, -ty), verb (-ate, -ize, -fy), adjective (-ful, -al,
+              -ble, -ous), adverb (-ly).
+            </li>
+            <li>
+              <b>A atau an:</b> berdasarkan bunyi awal, bukan huruf.
+              <i>a university</i>, <i>an hour</i>, <i>an engineer</i>.
+            </li>
+            <li>
+              <b>Plural:</b> tambah -s atau -es (<i>foxes</i>, <i>classes</i>,
+              <i>babies</i>).
+            </li>
+            <li>
+              <b>Kalimat</b> minimal punya satu subjek dan satu verb.
+              <i>The bus schedule has changed since last week</i> benar.
+              <i>Walking with the children to school</i> belum lengkap.
+            </li>
+          </ul>
+          <p class="dl">
+            <a href="materi/b_inggris.pdf">Unduh materi: b_inggris.pdf</a>
+          </p>
+        </article>
+
+        <article
+          class="panel"
+          id="p-linux"
+          role="tabpanel"
+          aria-labelledby="t-linux"
+          hidden
+        >
+          <h3>Linux dan sistem operasi</h3>
+          <p>Sistem operasi adalah perangkat lunak yang menjadi penghubung antara pengguna, aplikasi, dan perangkat keras komputer. Berikut rangkuman dari materi Konsep Dasar Sistem Operasi.</p>
+          <h4>Fungsi utama</h4>
+          <ul>
+            <li>Manajemen proses</li>
+            <li>Manajemen memori</li>
+            <li>Manajemen file dan direktori</li>
+            <li>Manajemen perangkat input/output</li>
+            <li>Keamanan dan proteksi</li>
+          </ul>
+          <h4>Contoh sistem operasi populer</h4>
+          <ul>
+            <li><b>Windows:</b> dominan di desktop, antarmuka grafis yang ramah pengguna.</li>
+            <li><b>Linux:</b> open source, multi-user, banyak dipakai di server.</li>
+            <li><b>macOS:</b> fokus pada antarmuka grafis, stabilitas, dan ekosistem Apple.</li>
+            <li><b>Unix:</b> kuat di server dan sistem besar.</li>
+            <li><b>Android dan iOS:</b> OS mobile berbasis Linux (Android) dan Unix (iOS).</li>
+          </ul>
+          <h4>Topik yang dibahas satu semester</h4>
+          <p>Komponen dan struktur OS, penjadwalan CPU, thread, sinkronisasi dan deadlock, manajemen memori, memori virtual, file dan direktori, manajemen I/O, penjadwalan disk, dan proteksi sistem.</p>
+          <p class="dl">
+            <a href="materi/sistem_operasi.pptx"
+              >Unduh materi: sistem_operasi.pptx</a
+            >
+          </p>
+        </article>
+
+        <h3 class="files-title">Materi lain (belum dirangkum)</h3>
+        <ul class="files">
+          <li>
+            <a href="materi/jaringan_komputer.pdf">jaringan_komputer.pdf</a>
+          </li>
+          <li><a href="materi/mtk_teknik.pptx">mtk_teknik.pptx</a></li>
+          <li><a href="materi/mtk_diskrt.pptx">mtk_diskrt.pptx</a></li>
+        </ul>
+      </section>
+
+      <section id="kontak" class="block alt">
+        <h2>Kontak</h2>
+        <ul class="contact">
+          <li>
+            Email:
+            <a href="mailto:farelaji0717@gmail.com">farelaji0717@gmail.com</a>
+          </li>
+          <li>
+            GitHub: <a href="https://github.com/nexonfrost">nexonfrost</a>
+          </li>
+          <li>
+            Instagram:
+            <a href="https://www.instagram.com/farelajid17m12y7/"
+              >@farelajid17m12y7</a
+            >
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="foot">
+      Dibuat untuk tugas akhir Learn Zone, sesi belajar semester 1 bersama kakak
+      kelas semester 3, HIMA TERAKOM Polindra.
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
+</html>
